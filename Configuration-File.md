@@ -1,4 +1,4 @@
-Nex-Board is using a YAML configuration file.
+Nex-Board is using a YAML configuration file named `config.toml`.
 I'll show you its sample below:
 
 ```yaml config.toml
